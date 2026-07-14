@@ -1,0 +1,43 @@
+# Credentials and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*secret*
+*credential*
+
+# Original and binary assets excluded from the public edition
+_assets/
+_shared/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.rar
+*.7z
+*.mp4
+*.bin
+*.hex
+*.elf
+*.axf
+
+# Machine-generated files
+*linkInfo*
+*compile_commands*
+*build_log*
+*JLinkLog*
+*subdir_rules*
+*subdir_vars*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
